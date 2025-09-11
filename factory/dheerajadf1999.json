@@ -1,0 +1,9 @@
+{
+	"name": "dheerajadf1999",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "13ee4ee2-a042-4f81-80f9-c3d7bfed6c5a",
+		"tenantId": "ce1beaa8-361c-490b-bb48-2bd18503a255"
+	}
+}
